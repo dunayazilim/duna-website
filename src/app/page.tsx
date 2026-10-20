@@ -61,6 +61,15 @@ const apps: Record<"tr" | "en", AppItem[]> = {
       linkLabel: "houndapp.xyz",
       icon: "/hound_icon.png",
     },
+    {
+      name: "Şehirli",
+      tagline: "Mahallenizde doğrulanan olaylar",
+      body: "İnsanların gördüğü olayları canlı haritaya taşıyan bir iOS ve Android uygulaması: kaza, yangın, sel, deprem ve daha fazlası. Aynı olayı ikinci bir kişi doğruladığında, yalnızca o bölgeyi seçenlere uyarı gider. AFAD'ın resmi deprem verileri de haritada; bildiren kişinin kimliği görünmez.",
+      platform: "iOS · Android",
+      href: "https://sehirli.app",
+      linkLabel: "sehirli.app",
+      icon: "/sehirli_icon.png",
+    },
   ],
   en: [
     {
@@ -89,6 +98,15 @@ const apps: Record<"tr" | "en", AppItem[]> = {
       href: "https://houndapp.xyz",
       linkLabel: "houndapp.xyz",
       icon: "/hound_icon.png",
+    },
+    {
+      name: "Şehirli",
+      tagline: "Verified incidents in your neighborhood",
+      body: "An iOS and Android app that puts what people see on a live map — accidents, fires, floods, earthquakes, and more, across Turkey. When a second person confirms an incident, an alert goes only to people who chose that area. Official AFAD earthquake data is on the map too, and whoever reports stays anonymous.",
+      platform: "iOS · Android",
+      href: "https://sehirli.app",
+      linkLabel: "sehirli.app",
+      icon: "/sehirli_icon.png",
     },
   ],
 };
