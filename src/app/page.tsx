@@ -27,20 +27,23 @@ type AppItem = {
   platform: string;
   href: string;
   linkLabel: string;
+  playHref?: string;
   icon: string;
 };
 
 /* Add an app: drop one entry into each language array below.
-   `icon` is optional — set it to a path in /public (e.g. "/viewmet-icon.png"). */
+   `icon` is optional — set it to a path in /public (e.g. "/viewmet-icon.png").
+   `playHref` is optional — a Google Play link shown next to the main link. */
 const apps: Record<"tr" | "en", AppItem[]> = {
   tr: [
     {
       name: "ViewMET",
       tagline: "Metropolitan Museum koleksiyonu cebinizde",
-      body: "Metropolitan Sanat Müzesi'nin tüm kataloğunu keşfetmek için bir iOS uygulaması: yüksek çözünürlüklü 400.000'den fazla eser, küratör notları, departmana göre gezinme, sanatçı, dönem, teknik ve kültüre göre arama, kendi kaydettiğiniz koleksiyonlar.",
-      platform: "iOS",
+      body: "Metropolitan Sanat Müzesi'nin tüm kataloğunu keşfetmek için bir iOS ve Android uygulaması: yüksek çözünürlüklü 400.000'den fazla eser, küratör notları, departmana göre gezinme, sanatçı, dönem, teknik ve kültüre göre arama, kendi kaydettiğiniz koleksiyonlar.",
+      platform: "iOS · Android",
       href: "https://apps.apple.com/us/app/viewmet-metropolitan-museum/id6761077023",
       linkLabel: "App Store",
+      playHref: "https://play.google.com/store/apps/details?id=com.duna.viewmet",
       icon: "/viewmet_icon.png",
     },
     {
@@ -75,10 +78,11 @@ const apps: Record<"tr" | "en", AppItem[]> = {
     {
       name: "ViewMET",
       tagline: "The Met's collection, in your pocket",
-      body: "An iOS app for exploring the Metropolitan Museum of Art's full catalog — 400,000+ works in high resolution, with curator notes, browsing by department, search by artist, period, medium, or culture, and collections you save yourself.",
-      platform: "iOS",
+      body: "An iOS and Android app for exploring the Metropolitan Museum of Art's full catalog — 400,000+ works in high resolution, with curator notes, browsing by department, search by artist, period, medium, or culture, and collections you save yourself.",
+      platform: "iOS · Android",
       href: "https://apps.apple.com/us/app/viewmet-metropolitan-museum/id6761077023",
       linkLabel: "App Store",
+      playHref: "https://play.google.com/store/apps/details?id=com.duna.viewmet",
       icon: "/viewmet_icon.png",
     },
     {
@@ -430,6 +434,19 @@ export default function Home() {
                 >
                   {app.linkLabel} ↗
                 </a>
+                {app.playHref ? (
+                  <>
+                    {" / "}
+                    <a
+                      href={app.playHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="app-link"
+                    >
+                      Google Play ↗
+                    </a>
+                  </>
+                ) : null}
               </article>
             ))}
           </div>
