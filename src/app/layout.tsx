@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s | Duna Yazılım",
   },
   description:
-    "App studio in Budapest and Istanbul. We build and publish our own mobile apps, and mobile MVPs for early-stage B2B SaaS startups. React Native, Node.js, Next.js.",
+    "App studio in Budapest and Istanbul. We design, build, and publish our own mobile apps for iOS and Android.",
   keywords: [
     "app studio",
     "mobile app studio",
@@ -17,26 +17,15 @@ export const metadata: Metadata = {
     "mobil uygulama geliştirme",
     "iOS app development",
     "ViewMET",
-    "mobile MVP",
-    "B2B SaaS",
-    "React Native",
-    "Node.js",
-    "full-stack developer",
     "mobile app development",
-    "Next.js",
-    "TypeScript",
     "duna yazılım",
     "duna yazılım danışmanlık",
     "duna yazılım danışmanlığı",
     "duna yazılım danışmanlık limited şirketi",
     "duna software",
-    "yazılım danışmanlığı",
     "yazılım",
     "duna",
     "yazılım şirketi",
-    "özel yazılım geliştirme",
-    "software consultancy",
-    "software development Turkey",
     "Duna Yazilim",
     "duna yazilim danismanlik",
   ],
@@ -63,7 +52,7 @@ export const metadata: Metadata = {
     siteName: "Duna Yazılım",
     title: "Duna Yazılım",
     description:
-      "App studio in Budapest and Istanbul. We build and publish our own mobile apps, and mobile MVPs for early-stage B2B SaaS startups.",
+      "App studio in Budapest and Istanbul. We design, build, and publish our own mobile apps for iOS and Android.",
     images: [
       {
         url: "/Logo.png",
@@ -76,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Duna Yazılım",
     description:
-      "App studio in Budapest and Istanbul. We build and publish our own mobile apps, and mobile MVPs for early-stage B2B SaaS startups.",
+      "App studio in Budapest and Istanbul. We design, build, and publish our own mobile apps for iOS and Android.",
     images: ["/Logo.png"],
   },
 };
@@ -87,7 +76,7 @@ const jsonLd = {
   name: "Duna Yazılım Danışmanlık Limited Şirketi",
   alternateName: ["Duna Yazılım", "Duna Software", "Duna Yazılım Danışmanlık"],
   description:
-    "App studio building and publishing its own mobile apps, and product engineering for early-stage B2B SaaS companies.",
+    "App studio designing, building, and publishing its own mobile apps.",
   url: "https://dunayazilim.com.tr",
   logo: "https://dunayazilim.com.tr/Logo.png",
   contactPoint: {

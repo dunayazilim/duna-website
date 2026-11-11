@@ -211,30 +211,6 @@ main {
   margin-bottom: 32px;
 }
 
-.services-list {
-  display: flex;
-  gap: 48px;
-  max-width: 1080px;
-  width: 100%;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.service {
-  flex: 1 1 260px;
-  max-width: 320px;
-  font-size: 13px;
-  line-height: 1.6;
-  letter-spacing: 0.02em;
-  color: #242225;
-}
-
-.service-title {
-  font-size: 13px;
-  text-decoration: underline;
-  margin-bottom: 12px;
-}
-
 .section-intro {
   max-width: 560px;
   text-align: center;
@@ -300,83 +276,6 @@ main {
   text-decoration: underline;
   display: inline-block;
   margin-top: 8px;
-}
-
-.case-studies {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 64px;
-  /* two 340px columns + one gap: keeps four cards as a balanced 2x2 */
-  max-width: 744px;
-  width: 100%;
-  justify-content: center;
-  align-items: stretch;
-}
-
-.case-study {
-  flex: 1 1 300px;
-  min-width: 0;
-  max-width: 340px;
-  border-left: 1.5px solid #242225;
-  padding: 4px 0 4px 24px;
-  font-size: 13px;
-  line-height: 1.6;
-  letter-spacing: 0.02em;
-  color: #242225;
-}
-
-.case-study-logo {
-  height: 32px;
-  object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.7;
-  margin-bottom: 12px;
-  display: block;
-}
-
-.case-study-link {
-  font-size: 13px;
-  color: #242225;
-  letter-spacing: 0.02em;
-  text-decoration: underline;
-  display: inline-block;
-  margin-bottom: 12px;
-}
-
-.case-study p {
-  margin-bottom: 8px;
-}
-
-.case-study p:last-child {
-  margin-bottom: 0;
-}
-
-.case-study strong {
-  font-weight: 400;
-  text-decoration: underline;
-}
-
-.process-list {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-  max-width: 720px;
-  width: 100%;
-}
-
-.process-step {
-  border-left: 1.5px solid #242225;
-  padding: 4px 0 4px 24px;
-  font-size: 13px;
-  line-height: 1.6;
-  letter-spacing: 0.02em;
-  color: #242225;
-}
-
-.process-step-title {
-  font-size: 13px;
-  text-decoration: underline;
-  margin-bottom: 8px;
 }
 
 .about-section {
@@ -483,54 +382,14 @@ footer {
   background: #ffffff;
   border: 1.5px solid #242225;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  padding: 14px 20px;
+  padding: 0;
   z-index: 101;
   animation: popIn 0.25s ease-out;
-}
-
-.contact-popup--calendar {
-  padding: 0;
   width: min(90vw, 600px);
   height: min(80vh, 680px);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-}
-
-.contact-back {
-  background: none;
-  border: none;
-  border-bottom: 1.5px solid #242225;
-  font-family: 'Source Code Pro', monospace;
-  font-size: 13px;
-  color: #242225;
-  cursor: pointer;
-  padding: 12px 20px;
-  text-align: left;
-  letter-spacing: 0.02em;
-  text-decoration: underline;
-  flex-shrink: 0;
-}
-
-.contact-options {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 13px;
-  color: #242225;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-}
-
-.contact-option {
-  background: none;
-  border: none;
-  font-family: 'Source Code Pro', monospace;
-  font-size: 13px;
-  color: #242225;
-  cursor: pointer;
-  padding: 0;
-  text-decoration: underline;
 }
 
 .contact-calendar {
@@ -556,24 +415,11 @@ footer {
     padding: 56px 20px;
   }
 
-  .services-list {
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-  }
-
-  .service {
-    flex: 0 0 auto;
-    max-width: 100%;
-  }
-
-  .case-studies,
   .apps-list {
     flex-direction: column;
     gap: 32px;
   }
 
-  .case-study,
   .app-card {
     flex: 0 0 auto;
     max-width: 100%;
@@ -601,18 +447,11 @@ footer {
     margin-top: 20px;
   }
 
-  .case-study,
-  .app-card,
-  .process-step {
+  .app-card {
     padding-left: 16px;
   }
 
   .contact-popup {
     width: calc(100vw - 32px);
-  }
-
-  .contact-options {
-    width: 100%;
-    justify-content: center;
   }
 }
