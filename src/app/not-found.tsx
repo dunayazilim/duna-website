@@ -2,29 +2,23 @@
 "use client";
 
 import LinkedInLink from "./LinkedInLink";
+import SiteFooter from "./SiteFooter";
 import { useEffect, useState } from "react";
 
 const texts = {
   tr: {
     contact: "İletişim",
-    footer: "© 2026, Duna Yazılım",
     notFound: "Bulunamadı",
-    contactEmail: "E-posta gönder",
-    contactMeeting: "Toplantı planla",
   },
   en: {
     contact: "Contact",
-    footer: "© 2026, Duna Yazılım",
     notFound: "Not Found",
-    contactEmail: "Send an email",
-    contactMeeting: "Schedule a meeting",
   },
 };
 
 export default function NotFound() {
   const [lang, setLang] = useState<"tr" | "en">("en");
   const [contactOpen, setContactOpen] = useState(false);
-  const [showCalendar, setShowCalendar] = useState(false);
   const t = texts[lang];
 
   useEffect(() => {
@@ -43,10 +37,7 @@ export default function NotFound() {
         <div className="site-actions">
           <button
             className="contact-button"
-            onClick={() => {
-              setContactOpen(true);
-              setShowCalendar(false);
-            }}
+            onClick={() => setContactOpen(true)}
           >
             {t.contact}
           </button>
@@ -82,36 +73,19 @@ export default function NotFound() {
         </section>
       </main>
 
-      <footer>{t.footer}</footer>
+      <SiteFooter />
 
       {contactOpen && (
         <div className="contact-overlay" onClick={() => setContactOpen(false)}>
           <div
-            className={`contact-popup${showCalendar ? " contact-popup--calendar" : ""}`}
+            className="contact-popup"
             onClick={(e) => e.stopPropagation()}
           >
-            {!showCalendar ? (
-              <div className="contact-options">
-                <a href="mailto:emir@dunayazilim.com.tr" className="contact-option">
-                  {t.contactEmail}
-                </a>
-                <span>/</span>
-                <button className="contact-option" onClick={() => setShowCalendar(true)}>
-                  {t.contactMeeting}
-                </button>
-              </div>
-            ) : (
-              <>
-                <button className="contact-back" onClick={() => setShowCalendar(false)}>
-                  &larr; {t.contact}
-                </button>
-                <iframe
-                  src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3RQUrTEXdZy6rbzoR9KlpC6HBNIanWL9hMD4vdY7wvuAb2wJ5jQdq5X07hnCaoIB-ILBaa8ZGF?gv=true"
-                  className="contact-calendar"
-                  title="Schedule a meeting"
-                />
-              </>
-            )}
+            <iframe
+              src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3RQUrTEXdZy6rbzoR9KlpC6HBNIanWL9hMD4vdY7wvuAb2wJ5jQdq5X07hnCaoIB-ILBaa8ZGF?gv=true"
+              className="contact-calendar"
+              title="Schedule a meeting"
+            />
           </div>
         </div>
       )}

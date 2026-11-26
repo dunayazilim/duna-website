@@ -2,6 +2,7 @@
 "use client";
 
 import LinkedInLink from "./LinkedInLink";
+import SiteFooter from "./SiteFooter";
 import { getAnalytics, isSupported } from "firebase/analytics";
 import { getApps, initializeApp } from "firebase/app";
 import { useEffect, useState } from "react";
@@ -118,7 +119,6 @@ const apps: Record<"tr" | "en", AppItem[]> = {
 const texts = {
   tr: {
     contact: "İletişim",
-    footer: "© 2026, Duna Yazılım",
     cookieNotice: "Bu site analitik için çerez kullanmaktadır.",
     cookieAccept: "Kabul Et",
     cookieReject: "Reddet",
@@ -141,7 +141,6 @@ const texts = {
   },
   en: {
     contact: "Contact",
-    footer: "© 2026, Duna Yazılım",
     cookieNotice: "This site uses cookies for analytics.",
     cookieAccept: "Accept",
     cookieReject: "Reject",
@@ -312,7 +311,7 @@ export default function Home() {
         </div>
       )}
 
-      <footer>{t.footer}</footer>
+      <SiteFooter />
 
       {contactOpen && (
         <div className="contact-overlay" onClick={() => setContactOpen(false)}>

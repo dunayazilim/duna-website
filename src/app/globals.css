@@ -306,6 +306,21 @@ footer {
   letter-spacing: 0.02em;
 }
 
+.company-info {
+  font-style: normal;
+  line-height: 1.6;
+  opacity: 0.7;
+  margin-top: 16px;
+}
+
+.company-info p + p {
+  margin-top: 12px;
+}
+
+.company-info a {
+  color: inherit;
+}
+
 @keyframes slideUp {
   from {
     transform: translateX(-50%) translateY(20px);
